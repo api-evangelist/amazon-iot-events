@@ -31,7 +31,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/amazon-iot-events.png
 tags:
@@ -268,6 +268,14 @@ common:
     description: Triggers Lambda functions to execute response workflows.
 - type: Integrations
   url: https://aws.amazon.com/marketplace/
+- type: UsageTerms
+  url: terms/amazon-iot-events-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-iot-events-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-iot-events-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-iot-events-ai-preferences.yml
 integrations:
 - name: Sign in
 - name: Agent Mode

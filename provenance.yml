@@ -5,10 +5,19 @@ artifacts:
   agentic-access/amazon-iot-events-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-iot-events-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-iot-events-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-iot-events-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   collections/amazon-iot-events-alarm-models-api.opencollection.json:
@@ -59,6 +68,12 @@ artifacts:
   collections/amazon-iot-events-tags-resourcearn-tagkeys-api.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/amazon-iot-events-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/amazon-iot-events-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/iot-events-acknowledge-flow-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -1364,7 +1379,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1431,6 +1446,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   openapi/_original/amazon-iot-events-openapi-original.yml:
@@ -1505,6 +1523,9 @@ artifacts:
     evidence: declared in the artifact
   sla/amazon-iot-events-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/amazon-iot-events-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/amazon-iot-events-vocabulary.yaml:
     method: unknown
